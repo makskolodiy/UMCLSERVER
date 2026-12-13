@@ -43,9 +43,21 @@
 .textcolor1{
     animation: textcolorrgb 2s linear infinite;
 }
-a {
+a:link {
     text-decoration: none;
     color: green;
+}
+a:visited {
+    text-decoration: none;
+    color: darkgreen;
+}
+a:hover {
+    text-decoration: none;
+    color: limegreen;
+}
+a:active {
+    text-decoration: none;
+    color: yellow;
 }
 .mkserver {
     display: flex;
